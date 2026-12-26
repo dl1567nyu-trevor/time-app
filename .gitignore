@@ -5,3 +5,9 @@ node_modules/
 # 本地模型运行时和权重（本机下载，体积 4GB 以上，不要提交）
 tools/llama/
 tools/models/
+
+# 项目材料单独保存，不发布到代码仓库
+/check_report_*
+/查新报告附件截图/
+/*.docx
+~$*.docx
